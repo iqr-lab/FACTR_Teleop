@@ -26,7 +26,7 @@
         rpy="0 0 3.14159" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/base_link.stl" />
+          filename="meshes/base_link.stl" />
       </geometry>
       <material
         name="">
@@ -40,7 +40,7 @@
         rpy="0 0 3.14159" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/base_link.stl" />
+          filename="meshes/base_link.stl" />
       </geometry>
     </collision>
   </link>
@@ -66,7 +66,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/link1.stl" />
+          filename="meshes/link1.stl" />
       </geometry>
       <material
         name="">
@@ -80,7 +80,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/link1.stl" />
+          filename="meshes/link1.stl" />
       </geometry>
     </collision>
   </link>
@@ -124,7 +124,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/link2.stl" />
+          filename="meshes/link2.stl" />
       </geometry>
       <material
         name="">
@@ -138,7 +138,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/link2.stl" />
+          filename="meshes/link2.stl" />
       </geometry>
     </collision>
   </link>
@@ -182,7 +182,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/link3.stl" />
+          filename="meshes/link3.stl" />
       </geometry>
       <material
         name="">
@@ -196,7 +196,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/link3.stl" />
+          filename="meshes/link3.stl" />
       </geometry>
     </collision>
   </link>
@@ -240,7 +240,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/link4.stl" />
+          filename="meshes/link4.stl" />
       </geometry>
       <material
         name="">
@@ -254,7 +254,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/link4.stl" />
+          filename="meshes/link4.stl" />
       </geometry>
     </collision>
   </link>
@@ -298,7 +298,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/link5.stl" />
+          filename="meshes/link5.stl" />
       </geometry>
       <material
         name="">
@@ -312,7 +312,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/link5.stl" />
+          filename="meshes/link5.stl" />
       </geometry>
     </collision>
   </link>
@@ -356,7 +356,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/link6.stl" />
+          filename="meshes/link6.stl" />
       </geometry>
       <material
         name="">
@@ -370,7 +370,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/link6.stl" />
+          filename="meshes/link6.stl" />
       </geometry>
     </collision>
   </link>
@@ -414,7 +414,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/link7.stl"  />
+          filename="meshes/link7.stl"  />
       </geometry>
       <material
         name="">
@@ -428,7 +428,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="file:///home/blakekight/Downloads/SI_FACTR_JiayuHU/URDF/xArm7/meshes/leader_handle_with_motor.stl" />
+          filename="meshes/leader_handle_with_motor.stl" />
       </geometry>
     </collision>
   </link>
